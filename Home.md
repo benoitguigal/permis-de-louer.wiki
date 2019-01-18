@@ -1,0 +1,3 @@
+Welcome to the permis-de-louer wiki!
+
+[Liens utiles]()
