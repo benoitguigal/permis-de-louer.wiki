@@ -1,3 +1,3 @@
 Welcome to the permis-de-louer wiki!
 
-[Liens utiles]()
+[Liens utiles](./liens-utiles)
