@@ -4,6 +4,7 @@
    * [Stratégie de Martine Vassal](http://m.lamarseillaise.fr/analyses-de-la-redaction/decryptage/73673-habitat-indigne-la-strategie-de-martine-vassal)
 * Contenu 
   * [ANIL obligation bailleur](https://www.anil.org/votre-projet/vous-etes-proprietaire/bailleur/location-vide/droits-et-obligations/#c121266)
+   * [Droits et obligations du bailleur](https://www.anil.org/fileadmin/ANIL/Editions_grand_public/serie_rapports_locatifs/droits_et_obligations_du_locataire_et_du_proprietaire.pdf)
 * Solutions
    * [ANAH Agence Nationale de l'Habitat](http://www.anah.fr/proprietaires/proprietaires-bailleurs/)
    * [ADEME](https://www.ademe.fr/particuliers-eco-citoyens/financer-projet/renovation)
