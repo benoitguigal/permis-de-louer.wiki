@@ -1,6 +1,7 @@
 * Problématique
    * [PAP Le permis de louer](https://www.pap.fr/bailleur/contrat-location/quand-faut-il-un-permis-pour-louer-un-logement/a19194)
    * [Nous les syndics marseillais soyons à la hauteur](https://www.immobiliere-pujol.fr/nous-les-syndics-marseillais-soyons-a-la-hauteur/)
+   * [Stratégie de Martine Vassal](http://m.lamarseillaise.fr/analyses-de-la-redaction/decryptage/73673-habitat-indigne-la-strategie-de-martine-vassal)
 * Contenu 
   * [ANIL obligation bailleur](https://www.anil.org/votre-projet/vous-etes-proprietaire/bailleur/location-vide/droits-et-obligations/#c121266)
 * Inspiration 
